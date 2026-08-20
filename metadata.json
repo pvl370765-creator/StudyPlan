@@ -1,0 +1,6 @@
+{
+  "name": "StudyPlan - Учебный планировщик",
+  "description": "Полноценный учебный планировщик: управление заданиями, предметами, фокус-таймер Pomodoro с фоновым режимом, регистрация аккаунтов, кастомные темы и аналитика",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

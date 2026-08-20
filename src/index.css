@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-light: #eff6ff;
+  --primary-dark-light: rgba(37, 99, 235, 0.15);
+  --primary-border: #bfdbfe;
+  --primary-text: #1d4ed8;
+  --primary-dark-text: #93c5fd;
+  --accent-from: #2563eb;
+  --accent-to: #4f46e5;
+  --accent-glow: rgba(37, 99, 235, 0.25);
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+/* Primary and accent dynamic utility classes */
+.bg-accent {
+  background-color: var(--primary) !important;
+}
+
+.bg-accent-hover:hover {
+  background-color: var(--primary-hover) !important;
+}
+
+.text-accent {
+  color: var(--primary) !important;
+}
+
+.border-accent {
+  border-color: var(--primary) !important;
+}
+
+.ring-accent {
+  --tw-ring-color: var(--primary) !important;
+}
+
+.bg-accent-subtle {
+  background-color: var(--primary-light) !important;
+}
+
+.dark .bg-accent-subtle {
+  background-color: var(--primary-dark-light) !important;
+}
+
+.text-accent-subtle {
+  color: var(--primary-text) !important;
+}
+
+.dark .text-accent-subtle {
+  color: var(--primary-dark-text) !important;
+}
+
+.gradient-accent-hero {
+  background: linear-gradient(135deg, var(--accent-from) 0%, var(--accent-to) 100%) !important;
+}
+
+.shadow-accent {
+  box-shadow: 0 10px 25px -5px var(--accent-glow) !important;
+}
